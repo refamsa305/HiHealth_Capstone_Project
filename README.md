@@ -39,8 +39,6 @@ Pastikan Anda telah menginstal **Python 3.7+**. Ikuti langkah-langkah di bawah i
    ```
    Aplikasi akan otomatis terbuka di browser melalui `http://localhost:8501`.
 
-## Tampilan Visual
-Aplikasi ini dirancang dengan tema gelap (Dark Green) yang modern dan menyajikan elemen visual yang intuitif berkat bantuan kustomisasi CSS di dalam folder `assets/`.
 
 ---
 *Proyek Capstone ini dikembangkan untuk tujuan analitik dan prediktif pada bidang kesehatan mental terkait aktivitas digital.*

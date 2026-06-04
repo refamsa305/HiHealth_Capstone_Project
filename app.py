@@ -54,7 +54,6 @@ base_df = load_base_data("data/social_media_mental_health.csv")
 # =========================================================================
 if page_mode == "Dashboard Analisis Data":
     st.title("Dashboard Analisis Media Sosial & Kesehatan Mental")
-    st.markdown("Dashboard interaktif bertema *Dark Green* berbasis pemisahan arsitektur komponen kode.")
     st.markdown("---")
     
     # Filter lokal penunjang eksplorasi grafik makro di halaman dashboard saja
